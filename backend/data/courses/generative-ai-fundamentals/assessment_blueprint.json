@@ -1,0 +1,33 @@
+{
+  "course_id": "course-generative-ai-fundamentals",
+  "blueprint_version": "v1.1-enterprise",
+  "weighting": {
+    "quiz_pct": 40,
+    "lab_pct": 40,
+    "capstone_pct": 20
+  },
+  "difficulty_mix_target": {
+    "easy_pct": 35,
+    "medium_pct": 45,
+    "hard_pct": 20
+  },
+  "capstone_rubric": [
+    {
+      "criterion": "Evaluation framework quality",
+      "max_points": 25
+    },
+    {
+      "criterion": "Safety and risk taxonomy rigor",
+      "max_points": 25
+    },
+    {
+      "criterion": "Governance completeness",
+      "max_points": 25
+    },
+    {
+      "criterion": "Deployment readiness decision quality",
+      "max_points": 25
+    }
+  ],
+  "minimum_passing_score_pct": 75
+}

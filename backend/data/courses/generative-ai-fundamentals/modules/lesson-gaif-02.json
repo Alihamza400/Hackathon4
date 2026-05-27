@@ -1,0 +1,56 @@
+{
+  "lesson_id": "lesson-gaif-02",
+  "module_id": "mod-gaif-01",
+  "position": 2,
+  "title": "Prompting, Safety, and Responsible Use",
+  "objective_code": "GAIF-OBJ-002",
+  "estimated_minutes": 45,
+  "summary": "Write effective prompts, evaluate outputs, and apply safety checks for responsible generative AI usage.",
+  "concept_explainer": {
+    "beginner": "Good prompts are clear about task, context, and output format.",
+    "intermediate": "Quality improves with constraints, examples, and explicit evaluation criteria.",
+    "advanced": "Responsible deployment needs policy filters, risk classification, and human review for high-impact decisions."
+  },
+  "worked_examples": [
+    {
+      "title": "Prompt Refinement Loop",
+      "steps": [
+        "Start with task and desired audience.",
+        "Add output schema requirements.",
+        "Add one concrete example.",
+        "Evaluate and revise based on error category."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "One universal prompt works for every scenario.",
+      "correction": "Prompt design is context-dependent and should be iteratively tested with acceptance criteria."
+    }
+  ],
+  "socratic_prompts": [
+    "Which missing constraint caused low-quality output?",
+    "How do you define a pass or fail output standard?",
+    "When should a human review be mandatory?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What improves prompt reliability?",
+      "a": "Clear constraints, examples, and explicit output format requirements."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Adding evaluation criteria to a prompt can improve output consistency.",
+      "answer_key": {
+        "correct_boolean": true
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Rewrite one weak prompt into a constrained prompt template.",
+    "Define one safety check and one quality check for generated output."
+  ]
+}

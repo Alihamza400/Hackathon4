@@ -1,0 +1,62 @@
+{
+  "lesson_id": "lesson-cnp-06",
+  "module_id": "mod-cnp-02",
+  "position": 3,
+  "title": "Resilience Patterns: Retries, Timeouts, and Backpressure",
+  "objective_code": "CNP-OBJ-006",
+  "estimated_minutes": 45,
+  "summary": "Design resilient Python services with controlled retries, explicit timeouts, and graceful degradation policies.",
+  "concept_explainer": {
+    "beginner": "Resilience patterns help your service handle failures without collapsing.",
+    "intermediate": "Retries, circuit breakers, and timeouts must be tuned to avoid making incidents worse.",
+    "advanced": "Reliable systems require backpressure, bounded concurrency, and dependency-specific failure budgets."
+  },
+  "worked_examples": [
+    {
+      "title": "Timeout and Retry Matrix",
+      "steps": [
+        "Set endpoint-specific timeout budgets.",
+        "Retry only idempotent operations.",
+        "Add exponential backoff with jitter.",
+        "Define fallback response for dependency outage."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "Retries always increase reliability.",
+      "correction": "Unbounded retries can amplify overload and increase overall failure rate."
+    }
+  ],
+  "socratic_prompts": [
+    "When should a call fail fast instead of retrying?",
+    "How does jitter improve system stability?",
+    "Which signals indicate your service needs backpressure controls?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "Why use exponential backoff with jitter?",
+      "a": "It reduces synchronized retry storms and improves recovery during partial outages."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "hard",
+      "prompt": "Which policy most reduces retry-driven outages?",
+      "options": [
+        "Unlimited retries with fixed delay",
+        "Retries on all errors including client validation failures",
+        "Bounded retries on idempotent calls with jittered backoff",
+        "No timeout configuration"
+      ],
+      "answer_key": {
+        "correct_index": 2
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Define timeout and retry policy by dependency class.",
+    "Implement one graceful-degradation fallback response path."
+  ]
+}

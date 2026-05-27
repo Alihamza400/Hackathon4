@@ -1,0 +1,74 @@
+{
+  "course_id": "course-cloud-native-python",
+  "slug": "cloud-native-python",
+  "title": "Cloud Native Python",
+  "description": "Design, package, deploy, and operate Python services with cloud-native principles, SLO-driven reliability, and hardened runtime controls.",
+  "grade_level": "professional",
+  "language_code": "en",
+  "version_label": "v1.1-enterprise",
+  "content_contract_version": "2026.05",
+  "enterprise_metadata": {
+    "owner_team": "course-companion-curriculum",
+    "review_cycle_days": 30,
+    "requires_sme_signoff": true,
+    "compliance_tags": [
+      "deterministic-phase1",
+      "cloud-ops",
+      "production-readiness"
+    ]
+  },
+  "prerequisites": [
+    "Intermediate Python",
+    "Linux command-line basics",
+    "Basic networking knowledge"
+  ],
+  "competency_outcomes": [
+    {
+      "code": "CNP-COMP-01",
+      "description": "Package secure and reproducible Python containers."
+    },
+    {
+      "code": "CNP-COMP-02",
+      "description": "Deploy resilient workloads with Kubernetes probes and rollout controls."
+    },
+    {
+      "code": "CNP-COMP-03",
+      "description": "Operate services with measurable SLO and incident response discipline."
+    }
+  ],
+  "assessment_policy": {
+    "quiz_weight_pct": 35,
+    "lab_weight_pct": 45,
+    "capstone_weight_pct": 20,
+    "minimum_passing_score_pct": 75
+  },
+  "modules": [
+    {
+      "module_id": "mod-cnp-01",
+      "position": 1,
+      "title": "Containers and Kubernetes Basics",
+      "lessons": [
+        "lesson-cnp-01",
+        "lesson-cnp-02"
+      ]
+    },
+    {
+      "module_id": "mod-cnp-02",
+      "position": 2,
+      "title": "Observability, Security, and Resilience",
+      "lessons": [
+        "lesson-cnp-04",
+        "lesson-cnp-05",
+        "lesson-cnp-06"
+      ]
+    },
+    {
+      "module_id": "mod-cnp-03",
+      "position": 3,
+      "title": "Production Operations Capstone",
+      "lessons": [
+        "lesson-cnp-03"
+      ]
+    }
+  ]
+}

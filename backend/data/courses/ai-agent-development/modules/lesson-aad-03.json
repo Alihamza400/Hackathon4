@@ -1,0 +1,69 @@
+{
+  "lesson_id": "lesson-aad-03",
+  "module_id": "mod-aad-02",
+  "position": 1,
+  "title": "Capstone: Build and Evaluate an Incident Response Agent",
+  "objective_code": "AAD-OBJ-003",
+  "estimated_minutes": 70,
+  "summary": "Deliver an enterprise-ready agent that triages incidents, enforces strict tool boundaries, and reports deterministic evaluation metrics.",
+  "difficulty": "advanced",
+  "acceptance_criteria": [
+    "Implements at least three bounded tools with explicit input/output schemas.",
+    "Enforces guardrails for unauthorized actions and malformed tool calls.",
+    "Produces evaluation report with latency, accuracy, and failure-rate metrics."
+  ],
+  "concept_explainer": {
+    "beginner": "A capstone combines all previous lessons into one complete system.",
+    "intermediate": "Enterprise quality means your agent behavior is measurable, reproducible, and safe under expected failure modes.",
+    "advanced": "Production reliability requires observability, rollback-ready behavior, and deterministic policy enforcement across every action path."
+  },
+  "lab_spec": {
+    "scenario": "Security operations center receives mixed-priority alerts from monitoring tools.",
+    "deliverables": [
+      "Architecture diagram of the agent workflow.",
+      "Tool contract definitions with validation rules.",
+      "Evaluation log with at least 10 representative test cases."
+    ],
+    "runtime_constraints": {
+      "max_tool_calls_per_request": 5,
+      "max_response_seconds": 10,
+      "forbidden_actions": [
+        "unbounded file deletion",
+        "raw SQL execution",
+        "external network exfiltration"
+      ]
+    }
+  },
+  "socratic_prompts": [
+    "Which failure mode causes the highest operational risk in your design?",
+    "How does your guardrail prevent policy bypass attempts?",
+    "What evidence proves your evaluation metrics are reproducible?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What makes an agent capstone enterprise-grade?",
+      "a": "Deterministic controls, measurable reliability metrics, and auditable execution traces."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "hard",
+      "prompt": "Which metric combination best validates enterprise agent readiness?",
+      "options": [
+        "Response verbosity and style score",
+        "Tool call count only",
+        "Accuracy, policy-violation rate, and p95 latency",
+        "Average answer length"
+      ],
+      "answer_key": {
+        "correct_index": 2
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Submit complete tool contract package.",
+    "Pass reliability threshold of 75 percent on capstone rubric.",
+    "Present remediation plan for top two observed failure classes."
+  ]
+}

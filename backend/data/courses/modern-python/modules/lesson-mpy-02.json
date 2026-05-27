@@ -1,0 +1,56 @@
+{
+  "lesson_id": "lesson-mpy-02",
+  "module_id": "mod-mpy-01",
+  "position": 2,
+  "title": "Testing Strategy and Reliability",
+  "objective_code": "MPY-OBJ-002",
+  "estimated_minutes": 40,
+  "summary": "Build reliable Python systems with layered tests, fixtures, and deterministic failure analysis.",
+  "concept_explainer": {
+    "beginner": "Tests verify your code does what you expect before users are affected.",
+    "intermediate": "Unit, integration, and contract tests each protect different failure surfaces.",
+    "advanced": "High reliability comes from deterministic fixtures, clear failure messages, and targeted regression suites."
+  },
+  "worked_examples": [
+    {
+      "title": "Testing an API Service Method",
+      "steps": [
+        "Unit test pure business logic.",
+        "Mock external adapters for error handling paths.",
+        "Run integration test against test database.",
+        "Add regression test for discovered bug."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "100 percent line coverage means no bugs.",
+      "correction": "Coverage is only one signal; behavior quality and scenario relevance matter more."
+    }
+  ],
+  "socratic_prompts": [
+    "Which failure modes does your unit test miss?",
+    "What data setup makes this bug reproducible?",
+    "How can your test message help future debugging?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "Why keep tests deterministic?",
+      "a": "Determinism prevents flaky outcomes and makes failures actionable."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Regression tests are written only before a bug appears.",
+      "answer_key": {
+        "correct_boolean": false
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Write one unit and one integration test for the same feature.",
+    "Add a reproducible regression test from a prior defect."
+  ]
+}

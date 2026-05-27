@@ -1,0 +1,62 @@
+{
+  "lesson_id": "lesson-cnp-01",
+  "module_id": "mod-cnp-01",
+  "position": 1,
+  "title": "Containerizing a Python API",
+  "objective_code": "CNP-OBJ-001",
+  "estimated_minutes": 35,
+  "summary": "Package a Python API as an immutable container image with clear runtime and dependency boundaries.",
+  "concept_explainer": {
+    "beginner": "A container bundles your app and dependencies so it runs the same way everywhere.",
+    "intermediate": "Cloud-native container images should be reproducible, minimal, and secure by default.",
+    "advanced": "Multi-stage builds, pinned dependencies, and non-root runtime users improve supply-chain safety and operational stability."
+  },
+  "worked_examples": [
+    {
+      "title": "FastAPI Docker Build",
+      "steps": [
+        "Use slim base image.",
+        "Install pinned requirements.",
+        "Copy only required app files.",
+        "Run app with explicit host and port."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "If it runs locally, production is guaranteed.",
+      "correction": "Production needs runtime limits, health checks, and consistent build metadata."
+    }
+  ],
+  "socratic_prompts": [
+    "Which build step causes the largest image size increase?",
+    "Why should your container avoid root execution?",
+    "How do health checks reduce downtime?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What is a key benefit of containerization?",
+      "a": "Runtime consistency across development, testing, and production."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "medium",
+      "prompt": "Which action most improves container security?",
+      "options": [
+        "Expose more ports",
+        "Run as non-root user",
+        "Use latest tag only",
+        "Disable logs"
+      ],
+      "answer_key": {
+        "correct_index": 1
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Create a Dockerfile with pinned dependencies.",
+    "Explain two hardening measures for production images."
+  ]
+}

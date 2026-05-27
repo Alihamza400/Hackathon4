@@ -1,0 +1,74 @@
+{
+  "course_id": "course-modern-python",
+  "slug": "modern-python",
+  "title": "Modern Python",
+  "description": "Master modern Python for maintainable, testable, and performance-aware enterprise software delivery.",
+  "grade_level": "professional",
+  "language_code": "en",
+  "version_label": "v1.1-enterprise",
+  "content_contract_version": "2026.05",
+  "enterprise_metadata": {
+    "owner_team": "course-companion-curriculum",
+    "review_cycle_days": 30,
+    "requires_sme_signoff": true,
+    "compliance_tags": [
+      "deterministic-phase1",
+      "python-engineering",
+      "quality-gates"
+    ]
+  },
+  "prerequisites": [
+    "Foundational Python syntax",
+    "Basic object-oriented concepts",
+    "Introductory software testing exposure"
+  ],
+  "competency_outcomes": [
+    {
+      "code": "MPY-COMP-01",
+      "description": "Apply type-driven design for robust Python interfaces."
+    },
+    {
+      "code": "MPY-COMP-02",
+      "description": "Build deterministic automated test strategies across layers."
+    },
+    {
+      "code": "MPY-COMP-03",
+      "description": "Implement maintainability and performance guardrails in CI."
+    }
+  ],
+  "assessment_policy": {
+    "quiz_weight_pct": 35,
+    "lab_weight_pct": 45,
+    "capstone_weight_pct": 20,
+    "minimum_passing_score_pct": 75
+  },
+  "modules": [
+    {
+      "module_id": "mod-mpy-01",
+      "position": 1,
+      "title": "Type Safety and Maintainable Design",
+      "lessons": [
+        "lesson-mpy-01",
+        "lesson-mpy-02"
+      ]
+    },
+    {
+      "module_id": "mod-mpy-02",
+      "position": 2,
+      "title": "Performance, Packaging, and CI Discipline",
+      "lessons": [
+        "lesson-mpy-04",
+        "lesson-mpy-05",
+        "lesson-mpy-06"
+      ]
+    },
+    {
+      "module_id": "mod-mpy-03",
+      "position": 3,
+      "title": "Enterprise Quality Capstone",
+      "lessons": [
+        "lesson-mpy-03"
+      ]
+    }
+  ]
+}

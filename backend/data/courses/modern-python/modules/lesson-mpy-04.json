@@ -1,0 +1,62 @@
+{
+  "lesson_id": "lesson-mpy-04",
+  "module_id": "mod-mpy-02",
+  "position": 1,
+  "title": "Performance Profiling and Optimization Strategy",
+  "objective_code": "MPY-OBJ-004",
+  "estimated_minutes": 45,
+  "summary": "Diagnose Python bottlenecks with profiling-first discipline and apply safe, measurable optimizations.",
+  "concept_explainer": {
+    "beginner": "Optimize only after measuring where time is actually spent.",
+    "intermediate": "Profiling helps separate CPU bottlenecks from I/O waits and memory pressure.",
+    "advanced": "Enterprise optimization prioritizes predictable latency and maintainable improvements over micro-benchmark wins."
+  },
+  "worked_examples": [
+    {
+      "title": "Profiling Workflow",
+      "steps": [
+        "Capture baseline latency and throughput.",
+        "Run profiler on critical path.",
+        "Target highest-impact function first.",
+        "Verify improvement with regression benchmark."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "Using faster syntax always improves end-to-end performance.",
+      "correction": "System-level bottlenecks often come from I/O, query patterns, or serialization overhead."
+    }
+  ],
+  "socratic_prompts": [
+    "Which metric proves optimization success in production context?",
+    "How do you avoid over-optimizing cold paths?",
+    "What tradeoff did your optimization introduce?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What is the first step in optimization?",
+      "a": "Measure baseline performance and identify real bottlenecks."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "medium",
+      "prompt": "What is the safest optimization sequence?",
+      "options": [
+        "Rewrite modules before profiling",
+        "Profile, optimize bottleneck, re-measure",
+        "Increase code complexity first",
+        "Disable tests for faster execution"
+      ],
+      "answer_key": {
+        "correct_index": 1
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Produce one benchmark report before and after an optimization.",
+    "Explain one optimization tradeoff with evidence."
+  ]
+}

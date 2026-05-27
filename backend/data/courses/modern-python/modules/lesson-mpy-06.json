@@ -1,0 +1,62 @@
+{
+  "lesson_id": "lesson-mpy-06",
+  "module_id": "mod-mpy-02",
+  "position": 3,
+  "title": "CI Quality Gates and Engineering Standards",
+  "objective_code": "MPY-OBJ-006",
+  "estimated_minutes": 45,
+  "summary": "Design CI pipelines that enforce typing, testing, linting, and release safety standards for Python services.",
+  "concept_explainer": {
+    "beginner": "Quality gates are automatic checks that stop risky changes before release.",
+    "intermediate": "Strong CI combines static analysis, tests, and policy checks into one reliable pipeline.",
+    "advanced": "Enterprise pipelines need fast feedback, clear failure ownership, and controlled exception processes."
+  },
+  "worked_examples": [
+    {
+      "title": "Python CI Gate Sequence",
+      "steps": [
+        "Run format and lint checks.",
+        "Run static typing checks.",
+        "Execute deterministic unit and integration tests.",
+        "Block merge when any critical gate fails."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "Developers can manually handle quality without CI enforcement.",
+      "correction": "Manual quality checks are inconsistent; CI ensures repeatable standards across teams."
+    }
+  ],
+  "socratic_prompts": [
+    "Which failed gate should block release unconditionally?",
+    "How do you handle urgent hotfixes without weakening standards?",
+    "What CI metric indicates rising technical debt risk?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What is the purpose of a CI quality gate?",
+      "a": "To prevent non-compliant or unstable changes from reaching shared environments."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "hard",
+      "prompt": "Which CI design is most enterprise-safe?",
+      "options": [
+        "Allow merge when tests fail if changes are small",
+        "Run lint only to save time",
+        "Enforce typed checks, tests, and explicit override policy",
+        "Skip integration tests in all branches"
+      ],
+      "answer_key": {
+        "correct_index": 2
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Define required and optional CI gates with rationale.",
+    "Implement one exception workflow with mandatory audit trail."
+  ]
+}

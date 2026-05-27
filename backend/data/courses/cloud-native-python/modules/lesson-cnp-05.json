@@ -1,0 +1,56 @@
+{
+  "lesson_id": "lesson-cnp-05",
+  "module_id": "mod-cnp-02",
+  "position": 2,
+  "title": "Security Baselines for Cloud-Native Python",
+  "objective_code": "CNP-OBJ-005",
+  "estimated_minutes": 45,
+  "summary": "Apply baseline security controls across container build, runtime identity, and secret handling.",
+  "concept_explainer": {
+    "beginner": "Cloud-native security means reducing risk at every stage from code to runtime.",
+    "intermediate": "Strong defaults include non-root containers, least privilege access, and secret isolation.",
+    "advanced": "Security posture improves when image provenance, runtime policy enforcement, and vulnerability response are integrated."
+  },
+  "worked_examples": [
+    {
+      "title": "Hardened Runtime Policy",
+      "steps": [
+        "Run container as non-root user.",
+        "Mount root filesystem as read-only where possible.",
+        "Inject secrets via managed secret store.",
+        "Scope service account to minimum required permissions."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "Security scanning at build time is sufficient.",
+      "correction": "You also need runtime controls and regular remediation workflows."
+    }
+  ],
+  "socratic_prompts": [
+    "What permission should your service account never have by default?",
+    "How can secret leakage occur in logs?",
+    "Which control reduces blast radius fastest during compromise?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "Why avoid running containers as root?",
+      "a": "Non-root execution limits privilege escalation and reduces impact of compromise."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Least-privilege service accounts are a core cloud-native security control.",
+      "answer_key": {
+        "correct_boolean": true
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Harden one deployment with non-root and least-privilege defaults.",
+    "Document secret handling strategy with no plaintext credential exposure."
+  ]
+}

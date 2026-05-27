@@ -1,0 +1,56 @@
+{
+  "lesson_id": "lesson-cnp-02",
+  "module_id": "mod-cnp-01",
+  "position": 2,
+  "title": "Kubernetes Deployments and Service Exposure",
+  "objective_code": "CNP-OBJ-002",
+  "estimated_minutes": 45,
+  "summary": "Deploy Python services to Kubernetes with resilient rollout settings and controlled network exposure.",
+  "concept_explainer": {
+    "beginner": "A Deployment manages your app replicas; a Service gives stable network access.",
+    "intermediate": "Replica counts, readiness probes, and rolling updates control reliability during change.",
+    "advanced": "Production resilience depends on tuned probes, resource requests/limits, and failure-aware rollout strategies."
+  },
+  "worked_examples": [
+    {
+      "title": "Rolling Update Strategy",
+      "steps": [
+        "Set replica count to 3.",
+        "Configure readiness endpoint.",
+        "Use rolling update with maxUnavailable 1.",
+        "Monitor rollout status before promotion."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "Service type alone guarantees availability.",
+      "correction": "Availability also requires healthy pods, probes, and sufficient resources."
+    }
+  ],
+  "socratic_prompts": [
+    "What happens if readiness probes always fail?",
+    "Why are resource limits important for cluster stability?",
+    "How does maxUnavailable affect user impact?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What does a Deployment provide?",
+      "a": "Declarative management of replica state and rollout behavior."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Readiness probes help keep unready pods out of live traffic.",
+      "answer_key": {
+        "correct_boolean": true
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Describe Deployment vs Service responsibilities.",
+    "Design readiness and liveness checks for a Python API."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "course_id": "course-cloud-native-python",
+  "sources": [
+    {
+      "platform": "Kubernetes Documentation",
+      "url": "https://kubernetes.io/docs/concepts/overview/",
+      "notes": "Use for cloud-native architecture concepts and object model terminology."
+    },
+    {
+      "platform": "FastAPI Documentation",
+      "url": "https://fastapi.tiangolo.com/",
+      "notes": "Use for Python API service implementation patterns."
+    }
+  ],
+  "license_check_required": true
+}

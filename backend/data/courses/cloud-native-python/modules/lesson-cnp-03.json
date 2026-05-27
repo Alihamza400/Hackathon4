@@ -1,0 +1,59 @@
+{
+  "lesson_id": "lesson-cnp-03",
+  "module_id": "mod-cnp-03",
+  "position": 1,
+  "title": "Capstone: Operate a Python Service with SLO and Safe Rollouts",
+  "objective_code": "CNP-OBJ-003",
+  "estimated_minutes": 75,
+  "summary": "Ship a production-grade Python API to Kubernetes with health probes, resource policies, and rollback-ready deployment strategy.",
+  "difficulty": "advanced",
+  "acceptance_criteria": [
+    "Deployment includes requests/limits and readiness/liveness probes.",
+    "Rollout strategy proves zero-downtime behavior under one planned release.",
+    "Runbook defines triage steps for at least three failure modes."
+  ],
+  "concept_explainer": {
+    "beginner": "Production readiness means your service stays available and recoverable during change.",
+    "intermediate": "SLOs translate reliability goals into measurable targets for latency and availability.",
+    "advanced": "Enterprise operations require combining policy, observability, and rollback mechanics into a predictable release process."
+  },
+  "lab_spec": {
+    "scenario": "Deploy a FastAPI service to a shared Kubernetes cluster with strict runtime governance.",
+    "deliverables": [
+      "Deployment and Service manifests.",
+      "Probe and resource policy rationale.",
+      "SLO dashboard summary and rollback evidence."
+    ],
+    "runtime_constraints": {
+      "max_error_rate_pct": 2,
+      "target_p95_latency_ms": 500,
+      "minimum_availability_pct": 99.5
+    }
+  },
+  "socratic_prompts": [
+    "Which metric should trigger rollback first: error rate or latency?",
+    "How would you prove your readiness probe is meaningful?",
+    "What resource setting prevents noisy-neighbor instability?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "Why are resource limits and probes both required?",
+      "a": "Limits protect cluster stability and probes protect traffic quality."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "A deployment can be considered production-ready without a rollback plan if probes pass.",
+      "answer_key": {
+        "correct_boolean": false
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Meet stated SLO targets for one controlled load run.",
+    "Demonstrate rollback completion in under 5 minutes.",
+    "Document final incident prevention checklist."
+  ]
+}

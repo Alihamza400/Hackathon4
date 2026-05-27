@@ -1,0 +1,33 @@
+{
+  "course_id": "course-ai-agent-development",
+  "blueprint_version": "v1.1-enterprise",
+  "weighting": {
+    "quiz_pct": 40,
+    "lab_pct": 40,
+    "capstone_pct": 20
+  },
+  "difficulty_mix_target": {
+    "easy_pct": 35,
+    "medium_pct": 45,
+    "hard_pct": 20
+  },
+  "capstone_rubric": [
+    {
+      "criterion": "Tool contract quality",
+      "max_points": 25
+    },
+    {
+      "criterion": "Guardrail effectiveness",
+      "max_points": 25
+    },
+    {
+      "criterion": "Evaluation metrics completeness",
+      "max_points": 25
+    },
+    {
+      "criterion": "Incident handling clarity",
+      "max_points": 25
+    }
+  ],
+  "minimum_passing_score_pct": 75
+}

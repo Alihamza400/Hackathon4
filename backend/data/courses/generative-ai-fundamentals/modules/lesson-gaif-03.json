@@ -1,0 +1,59 @@
+{
+  "lesson_id": "lesson-gaif-03",
+  "module_id": "mod-gaif-02",
+  "position": 1,
+  "title": "Capstone: Evaluate and Govern a GenAI Feature",
+  "objective_code": "GAIF-OBJ-003",
+  "estimated_minutes": 70,
+  "summary": "Create a deployment-ready evaluation and governance plan for a generative AI feature with defined risk controls.",
+  "difficulty": "advanced",
+  "acceptance_criteria": [
+    "Defines measurable quality metrics for correctness, safety, and consistency.",
+    "Implements risk taxonomy and mitigation actions for high-impact failure classes.",
+    "Produces governance checklist including human review and escalation criteria."
+  ],
+  "concept_explainer": {
+    "beginner": "A good GenAI feature needs both helpful output and safe behavior.",
+    "intermediate": "Evaluation should test normal cases, edge cases, and policy-sensitive prompts.",
+    "advanced": "Enterprise deployment requires ongoing measurement, drift monitoring, and clear ownership for risk decisions."
+  },
+  "lab_spec": {
+    "scenario": "Design governance for an internal assistant that summarizes compliance-related documents.",
+    "deliverables": [
+      "Evaluation matrix with pass/fail thresholds.",
+      "Safety test set with adversarial and ambiguous prompts.",
+      "Incident response policy for harmful or incorrect outputs."
+    ],
+    "runtime_constraints": {
+      "max_unreviewed_high_risk_outputs": 0,
+      "minimum_eval_set_size": 50,
+      "minimum_policy_coverage_pct": 90
+    }
+  },
+  "socratic_prompts": [
+    "Which single metric would you never ship without monitoring?",
+    "How do you classify a failure as critical vs recoverable?",
+    "When must human escalation override automated output?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What turns a GenAI prototype into a production feature?",
+      "a": "Defined evaluation thresholds, enforceable safety controls, and accountable governance."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "Prompt quality alone is enough to guarantee safe production behavior.",
+      "answer_key": {
+        "correct_boolean": false
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Complete governance checklist with explicit risk owners.",
+    "Achieve minimum evaluation threshold across quality and safety dimensions.",
+    "Document launch-readiness decision with justification."
+  ]
+}

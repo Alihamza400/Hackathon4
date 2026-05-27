@@ -1,0 +1,62 @@
+{
+  "lesson_id": "lesson-mpy-01",
+  "module_id": "mod-mpy-01",
+  "position": 1,
+  "title": "Type Hints and Data Modeling",
+  "objective_code": "MPY-OBJ-001",
+  "estimated_minutes": 35,
+  "summary": "Use type hints, dataclasses, and explicit interfaces to improve correctness and maintainability.",
+  "concept_explainer": {
+    "beginner": "Type hints describe what kind of data functions expect and return.",
+    "intermediate": "Dataclasses reduce boilerplate and make domain models readable and consistent.",
+    "advanced": "Type-driven design improves refactoring safety and enables stronger static analysis gates in CI."
+  },
+  "worked_examples": [
+    {
+      "title": "Typed Service Contract",
+      "steps": [
+        "Define dataclass for request payload.",
+        "Define return type alias.",
+        "Annotate function boundaries.",
+        "Validate with static checker."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "Type hints slow runtime by default.",
+      "correction": "Standard hints are primarily static metadata; they mostly improve tooling and readability."
+    }
+  ],
+  "socratic_prompts": [
+    "Which bug type is easier to catch with type hints?",
+    "When should you choose dataclass over plain dict?",
+    "How do typed boundaries help team collaboration?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "Why use type hints?",
+      "a": "To express intent clearly and catch interface mismatches earlier."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "easy",
+      "prompt": "What is a key benefit of dataclasses?",
+      "options": [
+        "Automatic distributed scaling",
+        "Reduced boilerplate for data objects",
+        "Mandatory runtime validation",
+        "Database migration support"
+      ],
+      "answer_key": {
+        "correct_index": 1
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Annotate a small module with complete input/output hints.",
+    "Refactor one dict-heavy model into a dataclass."
+  ]
+}

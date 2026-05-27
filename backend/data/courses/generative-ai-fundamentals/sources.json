@@ -1,0 +1,16 @@
+{
+  "course_id": "course-generative-ai-fundamentals",
+  "sources": [
+    {
+      "platform": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/",
+      "notes": "Use for baseline concepts and responsible AI framing."
+    },
+    {
+      "platform": "Hugging Face Course",
+      "url": "https://huggingface.co/docs/course/chapter1/1",
+      "notes": "Use for model, tokenizer, and pipeline fundamentals."
+    }
+  ],
+  "license_check_required": true
+}

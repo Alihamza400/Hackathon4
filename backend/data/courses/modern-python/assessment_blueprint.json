@@ -1,0 +1,33 @@
+{
+  "course_id": "course-modern-python",
+  "blueprint_version": "v1.1-enterprise",
+  "weighting": {
+    "quiz_pct": 35,
+    "lab_pct": 45,
+    "capstone_pct": 20
+  },
+  "difficulty_mix_target": {
+    "easy_pct": 35,
+    "medium_pct": 45,
+    "hard_pct": 20
+  },
+  "capstone_rubric": [
+    {
+      "criterion": "Type-safety design quality",
+      "max_points": 25
+    },
+    {
+      "criterion": "Test strategy reliability",
+      "max_points": 25
+    },
+    {
+      "criterion": "Observability usefulness",
+      "max_points": 25
+    },
+    {
+      "criterion": "Maintainability and code clarity",
+      "max_points": 25
+    }
+  ],
+  "minimum_passing_score_pct": 75
+}

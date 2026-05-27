@@ -1,0 +1,56 @@
+{
+  "lesson_id": "lesson-mpy-05",
+  "module_id": "mod-mpy-02",
+  "position": 2,
+  "title": "Packaging, Dependency Governance, and Reproducible Builds",
+  "objective_code": "MPY-OBJ-005",
+  "estimated_minutes": 40,
+  "summary": "Ship Python packages with deterministic dependency resolution and secure supply-chain practices.",
+  "concept_explainer": {
+    "beginner": "Packaging defines how your project is installed and reused.",
+    "intermediate": "Reproducible builds require pinned dependencies and environment parity.",
+    "advanced": "Enterprise dependency governance includes vulnerability policy, update cadence, and provenance controls."
+  },
+  "worked_examples": [
+    {
+      "title": "Release-Ready Package Checklist",
+      "steps": [
+        "Define project metadata and entry points.",
+        "Lock direct and transitive dependencies.",
+        "Build and test in clean environment.",
+        "Generate artifact and checksum for traceability."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "Pinning only top-level dependencies is enough.",
+      "correction": "Transitive dependencies can change behavior and security posture if left uncontrolled."
+    }
+  ],
+  "socratic_prompts": [
+    "Which dependency update strategy balances safety and agility?",
+    "How can you detect supply-chain drift early?",
+    "What metadata is required for internal package auditability?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "Why are reproducible builds important?",
+      "a": "They ensure consistent behavior across environments and simplify incident rollback."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Reproducible builds reduce environment-specific failures in production.",
+      "answer_key": {
+        "correct_boolean": true
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Create a deterministic dependency lock strategy.",
+    "Document dependency update and vulnerability response policy."
+  ]
+}

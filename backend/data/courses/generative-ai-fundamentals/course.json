@@ -1,0 +1,63 @@
+{
+  "course_id": "course-generative-ai-fundamentals",
+  "slug": "generative-ai-fundamentals",
+  "title": "Generative AI Fundamentals",
+  "description": "Learn foundational generative AI concepts, prompting strategy, evaluation methods, and responsible deployment controls.",
+  "grade_level": "professional",
+  "language_code": "en",
+  "version_label": "v1.1-enterprise",
+  "content_contract_version": "2026.05",
+  "enterprise_metadata": {
+    "owner_team": "course-companion-curriculum",
+    "review_cycle_days": 30,
+    "requires_sme_signoff": true,
+    "compliance_tags": [
+      "deterministic-phase1",
+      "responsible-ai",
+      "evaluation-discipline"
+    ]
+  },
+  "prerequisites": [
+    "Basic machine learning vocabulary",
+    "General software product understanding"
+  ],
+  "competency_outcomes": [
+    {
+      "code": "GAIF-COMP-01",
+      "description": "Explain language model behavior and limits accurately."
+    },
+    {
+      "code": "GAIF-COMP-02",
+      "description": "Design prompts with measurable quality criteria."
+    },
+    {
+      "code": "GAIF-COMP-03",
+      "description": "Apply responsible AI and risk-control frameworks to deployment scenarios."
+    }
+  ],
+  "assessment_policy": {
+    "quiz_weight_pct": 40,
+    "lab_weight_pct": 40,
+    "capstone_weight_pct": 20,
+    "minimum_passing_score_pct": 75
+  },
+  "modules": [
+    {
+      "module_id": "mod-gaif-01",
+      "position": 1,
+      "title": "Core Concepts and Prompting Basics",
+      "lessons": [
+        "lesson-gaif-01",
+        "lesson-gaif-02"
+      ]
+    },
+    {
+      "module_id": "mod-gaif-02",
+      "position": 2,
+      "title": "Evaluation and Responsible Deployment Capstone",
+      "lessons": [
+        "lesson-gaif-03"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "workflow_version": "2026.05",
+  "stages": [
+    {
+      "name": "curriculum_draft",
+      "owner_role": "curriculum_engineer",
+      "exit_criteria": [
+        "All lessons map to objective_code",
+        "Assessment and milestone fields populated"
+      ]
+    },
+    {
+      "name": "sme_review",
+      "owner_role": "subject_matter_expert",
+      "exit_criteria": [
+        "Technical correctness verified",
+        "Misconceptions and edge cases validated"
+      ]
+    },
+    {
+      "name": "qa_validation",
+      "owner_role": "learning_qa",
+      "exit_criteria": [
+        "JSON schema validation passed",
+        "Deterministic quiz scoring checks passed",
+        "Readability and progression checks passed"
+      ]
+    },
+    {
+      "name": "release_approval",
+      "owner_role": "program_manager",
+      "exit_criteria": [
+        "All blockers resolved",
+        "Version label incremented",
+        "Ingestion manifest generated"
+      ]
+    }
+  ],
+  "review_sla_days": 7
+}

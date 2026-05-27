@@ -1,0 +1,66 @@
+{
+  "lesson_id": "lesson-aad-02",
+  "module_id": "mod-aad-01",
+  "position": 2,
+  "title": "Tool Use and Guardrails",
+  "objective_code": "AAD-OBJ-002",
+  "estimated_minutes": 40,
+  "summary": "Design robust tool contracts and enforce safe execution boundaries for agent actions.",
+  "concept_explainer": {
+    "beginner": "Tools give agents real capabilities like searching, writing files, or querying data.",
+    "intermediate": "Each tool should define strict input schema, output schema, and explicit failure states.",
+    "advanced": "Guardrails include policy checks, execution budgets, and post-action verification to prevent cascading errors."
+  },
+  "worked_examples": [
+    {
+      "title": "Database Query Tool Contract",
+      "steps": [
+        "Validate SQL template id instead of raw SQL.",
+        "Allow readonly scope only.",
+        "Return rows with capped limit.",
+        "Attach execution metadata for traceability."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "More tools always means a better agent.",
+      "correction": "Extra tools increase decision complexity; only include tools with clear value and safety controls."
+    }
+  ],
+  "socratic_prompts": [
+    "What is the minimum schema your tool needs to be safe?",
+    "How can you prevent unrestricted file writes?",
+    "Which post-action checks prove the action succeeded?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "Why use strict input schemas for tools?",
+      "a": "They prevent malformed actions and reduce unsafe or ambiguous executions."
+    },
+    {
+      "q": "What is an execution budget?",
+      "a": "A fixed limit on calls, time, or cost that bounds the agent's action space."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "medium",
+      "prompt": "What is the strongest guardrail for a database read tool?",
+      "options": [
+        "Color-coded logs",
+        "Readonly templates with row limits",
+        "Longer retries",
+        "Verbose system prompts"
+      ],
+      "answer_key": {
+        "correct_index": 1
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Write a safe tool contract with input, output, and error schema.",
+    "Define at least two guardrails for an external API tool."
+  ]
+}

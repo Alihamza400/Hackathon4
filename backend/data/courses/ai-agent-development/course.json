@@ -1,0 +1,64 @@
+{
+  "course_id": "course-ai-agent-development",
+  "slug": "ai-agent-development",
+  "title": "AI Agent Development",
+  "description": "Build production-grade AI agents with deterministic architecture boundaries, tool orchestration contracts, safety guardrails, and measurable evaluation loops.",
+  "grade_level": "professional",
+  "language_code": "en",
+  "version_label": "v1.1-enterprise",
+  "content_contract_version": "2026.05",
+  "enterprise_metadata": {
+    "owner_team": "course-companion-curriculum",
+    "review_cycle_days": 30,
+    "requires_sme_signoff": true,
+    "compliance_tags": [
+      "deterministic-phase1",
+      "audit-ready",
+      "enterprise-lab"
+    ]
+  },
+  "prerequisites": [
+    "Intermediate Python",
+    "Basic API concepts",
+    "Fundamental software architecture understanding"
+  ],
+  "competency_outcomes": [
+    {
+      "code": "AAD-COMP-01",
+      "description": "Design deterministic agent pipelines with bounded tool usage."
+    },
+    {
+      "code": "AAD-COMP-02",
+      "description": "Implement safety guardrails and post-action verification checks."
+    },
+    {
+      "code": "AAD-COMP-03",
+      "description": "Evaluate agent quality with measurable reliability metrics."
+    }
+  ],
+  "assessment_policy": {
+    "quiz_weight_pct": 40,
+    "lab_weight_pct": 40,
+    "capstone_weight_pct": 20,
+    "minimum_passing_score_pct": 75
+  },
+  "modules": [
+    {
+      "module_id": "mod-aad-01",
+      "position": 1,
+      "title": "Agent Foundations and Architectures",
+      "lessons": [
+        "lesson-aad-01",
+        "lesson-aad-02"
+      ]
+    },
+    {
+      "module_id": "mod-aad-02",
+      "position": 2,
+      "title": "Enterprise Capstone and Evaluation",
+      "lessons": [
+        "lesson-aad-03"
+      ]
+    }
+  ]
+}

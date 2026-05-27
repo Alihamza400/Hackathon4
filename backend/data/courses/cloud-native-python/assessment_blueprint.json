@@ -1,0 +1,33 @@
+{
+  "course_id": "course-cloud-native-python",
+  "blueprint_version": "v1.1-enterprise",
+  "weighting": {
+    "quiz_pct": 35,
+    "lab_pct": 45,
+    "capstone_pct": 20
+  },
+  "difficulty_mix_target": {
+    "easy_pct": 30,
+    "medium_pct": 50,
+    "hard_pct": 20
+  },
+  "capstone_rubric": [
+    {
+      "criterion": "Deployment correctness",
+      "max_points": 25
+    },
+    {
+      "criterion": "SLO compliance",
+      "max_points": 25
+    },
+    {
+      "criterion": "Rollout and rollback safety",
+      "max_points": 25
+    },
+    {
+      "criterion": "Runbook quality",
+      "max_points": 25
+    }
+  ],
+  "minimum_passing_score_pct": 75
+}

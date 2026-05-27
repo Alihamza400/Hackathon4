@@ -1,0 +1,2 @@
+"""Course Companion backend package."""
+

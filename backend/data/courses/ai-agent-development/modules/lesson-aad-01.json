@@ -1,0 +1,74 @@
+{
+  "lesson_id": "lesson-aad-01",
+  "module_id": "mod-aad-01",
+  "position": 1,
+  "title": "What Is an AI Agent?",
+  "objective_code": "AAD-OBJ-001",
+  "estimated_minutes": 35,
+  "summary": "Define AI agents, distinguish them from simple chat flows, and map core runtime parts.",
+  "concept_explainer": {
+    "beginner": "An AI agent is a system that can plan steps and use tools to finish a goal, not just answer one message.",
+    "intermediate": "A practical agent loop includes input interpretation, state tracking, tool selection, action execution, and result checking.",
+    "advanced": "Agent quality depends on constraint design, tool contract clarity, and deterministic guardrails that limit unsafe or low-value action paths."
+  },
+  "worked_examples": [
+    {
+      "title": "Support Ticket Triage Agent",
+      "steps": [
+        "Receive ticket text and metadata.",
+        "Classify urgency and category.",
+        "Call policy lookup tool for response template.",
+        "Propose draft and confidence label."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "Any chatbot is an agent.",
+      "correction": "A chatbot becomes agentic only when it can choose and execute bounded actions toward goals."
+    }
+  ],
+  "socratic_prompts": [
+    "If your system cannot call tools, in what sense is it still limited?",
+    "What failures happen when the tool contract is ambiguous?",
+    "Which part should be deterministic for auditability?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What makes a system an agent?",
+      "a": "Goal-oriented planning plus action execution through tools under constraints."
+    },
+    {
+      "q": "Why do deterministic boundaries matter?",
+      "a": "They keep outcomes reproducible, safer, and easier to debug."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "easy",
+      "prompt": "Which feature most clearly indicates agent behavior?",
+      "options": [
+        "Formatted markdown output",
+        "Tool selection and action execution",
+        "Longer response length",
+        "Friendly tone"
+      ],
+      "answer_key": {
+        "correct_index": 1
+      }
+    },
+    {
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Deterministic constraints can improve debugging in agent systems.",
+      "answer_key": {
+        "correct_boolean": true
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Explain agent vs chatbot in two sentences.",
+    "List at least three runtime components of an agent loop."
+  ]
+}

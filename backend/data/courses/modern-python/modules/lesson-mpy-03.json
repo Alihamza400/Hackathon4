@@ -1,0 +1,68 @@
+{
+  "lesson_id": "lesson-mpy-03",
+  "module_id": "mod-mpy-03",
+  "position": 1,
+  "title": "Capstone: Build a Typed, Tested, and Observable Python Service Core",
+  "objective_code": "MPY-OBJ-003",
+  "estimated_minutes": 70,
+  "summary": "Deliver a production-quality Python module with strict typing, layered tests, and operationally useful diagnostics.",
+  "difficulty": "advanced",
+  "acceptance_criteria": [
+    "Exports fully typed public interfaces with no unresolved Any usage in core domain code.",
+    "Provides deterministic unit and integration test suite with stable fixtures.",
+    "Includes structured logs and error taxonomy that supports rapid incident triage."
+  ],
+  "concept_explainer": {
+    "beginner": "Enterprise code is code that other engineers can trust, read, and maintain under pressure.",
+    "intermediate": "Typed contracts plus robust tests reduce regressions and speed up safe refactoring.",
+    "advanced": "Engineering maturity emerges when correctness, observability, and change safety are designed together, not bolted on later."
+  },
+  "lab_spec": {
+    "scenario": "Implement a task orchestration core library used by multiple internal services.",
+    "deliverables": [
+      "Domain model package with complete type hints.",
+      "Test suite with explicit boundary and failure-path coverage.",
+      "Quality report summarizing static analysis, test pass rate, and lint compliance."
+    ],
+    "runtime_constraints": {
+      "minimum_test_pass_rate_pct": 100,
+      "minimum_branch_coverage_pct": 80,
+      "forbidden_practices": [
+        "implicit global state mutations",
+        "silent exception swallowing"
+      ]
+    }
+  },
+  "socratic_prompts": [
+    "Which interface would break first if input shape changes unexpectedly?",
+    "How can one flaky fixture hide a systemic design issue?",
+    "What log field is essential for reconstructing production failures?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "Why combine typing and tests instead of choosing one?",
+      "a": "Typing prevents interface drift while tests validate runtime behavior and edge cases."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "hard",
+      "prompt": "Which change most directly improves long-term maintainability?",
+      "options": [
+        "Adding longer comments to unstable functions",
+        "Introducing typed boundaries and deterministic integration tests",
+        "Skipping integration tests for speed",
+        "Using random test data without seeds"
+      ],
+      "answer_key": {
+        "correct_index": 1
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Deliver capstone with full quality gate pass.",
+    "Explain one concrete tradeoff made between performance and maintainability.",
+    "Publish remediation list for any failed quality criteria."
+  ]
+}

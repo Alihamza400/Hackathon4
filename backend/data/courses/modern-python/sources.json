@@ -1,0 +1,16 @@
+{
+  "course_id": "course-modern-python",
+  "sources": [
+    {
+      "platform": "Python Documentation",
+      "url": "https://docs.python.org/3/tutorial/",
+      "notes": "Use for language fundamentals and idiomatic syntax references."
+    },
+    {
+      "platform": "Python Documentation - Typing",
+      "url": "https://docs.python.org/3/library/typing.html",
+      "notes": "Use for type-hinting and static analysis concepts."
+    }
+  ],
+  "license_check_required": true
+}

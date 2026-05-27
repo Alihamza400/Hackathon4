@@ -1,0 +1,62 @@
+{
+  "lesson_id": "lesson-cnp-04",
+  "module_id": "mod-cnp-02",
+  "position": 1,
+  "title": "Observability Foundations for Python Services",
+  "objective_code": "CNP-OBJ-004",
+  "estimated_minutes": 40,
+  "summary": "Implement actionable logging, metrics, and tracing foundations for cloud-native Python APIs.",
+  "concept_explainer": {
+    "beginner": "Observability helps you understand what your service is doing in production.",
+    "intermediate": "Logs, metrics, and traces answer different questions and should be designed together.",
+    "advanced": "High-signal telemetry requires schema discipline, low-cardinality labels, and service-level objectives."
+  },
+  "worked_examples": [
+    {
+      "title": "Request Telemetry Blueprint",
+      "steps": [
+        "Assign request correlation IDs.",
+        "Emit structured log entries for start, success, and failure.",
+        "Record latency histogram and error counter.",
+        "Trace downstream call duration."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "More logs always improve observability.",
+      "correction": "Unstructured high-volume logs can hide critical signals and increase triage time."
+    }
+  ],
+  "socratic_prompts": [
+    "Which production question can metrics answer faster than logs?",
+    "How would you detect a dependency timeout pattern?",
+    "Why is correlation ID propagation essential in distributed systems?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What are the three observability pillars?",
+      "a": "Logs, metrics, and traces."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "medium",
+      "prompt": "Which telemetry choice best supports rapid incident triage?",
+      "options": [
+        "Plain-text logs without request IDs",
+        "Structured logs plus latency and error metrics",
+        "Metrics only with no logs",
+        "Traces only for success paths"
+      ],
+      "answer_key": {
+        "correct_index": 1
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Emit structured logs with request correlation IDs.",
+    "Define at least two SLO-aligned service metrics."
+  ]
+}

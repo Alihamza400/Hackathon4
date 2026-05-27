@@ -1,0 +1,37 @@
+{
+  "manifest_version": "2026.05",
+  "phase": "phase1",
+  "launch_profile": "deterministic-backend-first",
+  "priority_courses": [
+    {
+      "course_id": "course-modern-python",
+      "slug": "modern-python",
+      "status": "primary",
+      "reason": "Deterministic objective coverage and strong rule-based assessment fit."
+    },
+    {
+      "course_id": "course-cloud-native-python",
+      "slug": "cloud-native-python",
+      "status": "primary",
+      "reason": "Operationally concrete content with measurable labs and reliability metrics."
+    }
+  ],
+  "secondary_courses": [
+    {
+      "course_id": "course-ai-agent-development",
+      "slug": "ai-agent-development",
+      "status": "secondary"
+    },
+    {
+      "course_id": "course-generative-ai-fundamentals",
+      "slug": "generative-ai-fundamentals",
+      "status": "secondary"
+    }
+  ],
+  "minimum_release_criteria": [
+    "All lesson JSON files parse successfully.",
+    "All primary-course lessons include objective_code and at least one quiz item.",
+    "All primary-course modules include progression from fundamentals to capstone.",
+    "Assessment blueprint exists for each primary course."
+  ]
+}

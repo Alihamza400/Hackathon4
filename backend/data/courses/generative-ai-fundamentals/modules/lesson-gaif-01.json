@@ -1,0 +1,62 @@
+{
+  "lesson_id": "lesson-gaif-01",
+  "module_id": "mod-gaif-01",
+  "position": 1,
+  "title": "How Generative AI Models Work",
+  "objective_code": "GAIF-OBJ-001",
+  "estimated_minutes": 35,
+  "summary": "Understand training intuition, token prediction, and model behavior limits in practical terms.",
+  "concept_explainer": {
+    "beginner": "Generative AI models learn patterns from large datasets and predict likely next tokens.",
+    "intermediate": "Model outputs are probability-driven and depend on input context, not true understanding.",
+    "advanced": "Model capability is constrained by training data coverage, objective functions, and inference-time controls."
+  },
+  "worked_examples": [
+    {
+      "title": "Next-Token Intuition",
+      "steps": [
+        "Give short prompt context.",
+        "Compare likely candidate tokens.",
+        "Observe how one added sentence shifts output.",
+        "Discuss why confidence and correctness can differ."
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "wrong_idea": "If output sounds confident, it is factual.",
+      "correction": "Fluent text can still be incorrect; grounding and verification are required."
+    }
+  ],
+  "socratic_prompts": [
+    "What does token prediction optimize for?",
+    "Why can hallucination happen even with good prompts?",
+    "How can context improve output reliability?"
+  ],
+  "grounded_qa_pairs": [
+    {
+      "q": "What core task does a language model perform?",
+      "a": "It predicts likely next tokens based on prior context."
+    }
+  ],
+  "quiz_items": [
+    {
+      "type": "mcq_single",
+      "difficulty": "easy",
+      "prompt": "Which statement is most accurate?",
+      "options": [
+        "Language models always retrieve facts from live internet.",
+        "Language models predict tokens from context.",
+        "Language models guarantee correct reasoning.",
+        "Language models have perfect memory of all data."
+      ],
+      "answer_key": {
+        "correct_index": 1
+      }
+    }
+  ],
+  "progress_milestones": [
+    "Explain token prediction in plain language.",
+    "Name two reasons confident output may still be wrong."
+  ]
+}
